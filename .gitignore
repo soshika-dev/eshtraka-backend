@@ -1,0 +1,77 @@
+# --- Python artifacts ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+.ropeproject/
+
+# --- Jupyter / notebooks (if any) ---
+.ipynb_checkpoints/
+
+# --- Env & secrets ---
+.env
+.env.*
+!.env.example
+*.env.local
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Coverage / testing caches ---
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.pytest_cache/
+.coveragexml
+coverage.xml
+
+# --- Type/lint caches ---
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# --- Alembic (keep versions folder content; ignore local caches) ---
+alembic.ini
+.migrations_tmp/
+
+# --- SQLite or local DB files (just in case) ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Redis / DB data volumes (if created locally) ---
+redis_data/
+db_data/
+
+# --- Docker ---
+*.pid
+*.pid.lock
+
+# --- Node leftovers (if any tooling pulls node) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
